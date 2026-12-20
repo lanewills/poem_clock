@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 # Time between poem generations in minutes. Works best with intervals of 1, 5, 15, 30, or 60.
 interval = 5
 # OpenAI model to use
-ai_model = "gpt-4o-mini"
+ai_model = "gpt-6-luna"
 
 epd = epd4in26.EPD()
 
